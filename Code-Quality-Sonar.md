@@ -1,0 +1,1 @@
+# Configure sonar in local
