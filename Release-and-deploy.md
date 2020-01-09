@@ -4,7 +4,8 @@
 2. git pull
 
 **Release**
-1. change pom version : mvn versions:set -DnewVersion=x.y.z -DgenerateBackupPoms=false
+1. change pom version : <br/>
+mvn versions:set -DnewVersion=x.y.z -DgenerateBackupPoms=false
 2. run : mvn clean install
 3. git commit -m "update to version **x.y.z**
 4. create tag and push it: <br/>
