@@ -18,7 +18,7 @@ mvn versions:set -DnewVersion=x.y.z -DgenerateBackupPoms=false
 git commit -m "update to v**x.y+1.z**" <br/>
 git push -u origin <YOUR_BRANCH> <br/>
 
-# Deploy
+# Deploy steps
 after clean install deploy your generated war in tomcat
 1. Go to : $CATALINA_HOME/bin
 2. Shutdown server : catalina.bat stop
