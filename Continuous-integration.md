@@ -1,4 +1,4 @@
-# Jenkins continuous integration
+# Jenkins
 ## Create Jobs
 ### Build a specific branch/tag of maven project
 ### Deploy a specific version in a specific environnement
