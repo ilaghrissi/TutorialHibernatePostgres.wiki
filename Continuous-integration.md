@@ -11,3 +11,4 @@ In this article we use  : **Jenkins ver. 2.190.3**
 ### Build a specific branch/tag of maven project
 ### Deploy a specific version in a specific environnement
 ### Release a specific branch
+### Job after every merge in master run steps: build -> run sonar -> deploy
