@@ -16,3 +16,7 @@ git push origin v**x.y.z**
 if you want to delievre bug change bugFix (x.y.z+1) <br/>
 git commit -m "update to v**x.y+1.z**" <br/>
 git push -u origin <YOUR_BRANCH> <br/>
+
+# Deploy
+deploy your generated war after clean install in tomcat
+
