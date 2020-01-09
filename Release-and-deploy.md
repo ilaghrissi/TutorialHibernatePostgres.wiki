@@ -15,4 +15,4 @@ git push origin v**x.y.z**
 1. change pom to next SNAPSHOT (x.y+1.z) <br/>
 if you want to delievre bug change bugFix (x.y.z+1) <br/>
 git commit -m "update to v**x.y+1.z**" <br/>
-git push -u origin YOUR_BRANCH <br/>
+git push -u origin <YOUR_BRANCH> <br/>
