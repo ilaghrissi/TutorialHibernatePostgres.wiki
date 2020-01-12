@@ -22,7 +22,7 @@ acces to sonar with : http://localhost:9000
 
 **NB : every change of your code, you should redo the step 5 in order to refrech statistics.**
 
-# Configure sonar with jenkins
+# Configure sonar with jenkins in local project
 Step 1 : add new file 'sonar-project.properties' in root of your project near to pom.xml with properties : 
 `# Required metadata`<br/>
 `sonar.projectKey=TutorialHibernatePostgres`<br/>
@@ -41,3 +41,6 @@ Step 1 : add new file 'sonar-project.properties' in root of your project near to
 
 Step 2: in jenkins section 'Post Steps' <br/>
 Add Execute SonarQube Scanner
+
+# Configure sonar with jenkins in git project
+Instead of creating a file add all the properties in 'Analysis properties'
