@@ -13,5 +13,10 @@ Options
 -j: Name of JMeter run log file
 -Jnb_thread: if you have a variable named ${__P(nb_thread, 1)} (always -J prefix before your variable)
 </pre>
+
+# Run test with external properties file : 
+<pre>
+jmeter -n -t test.jmx --systemPropertyFile CHEMIN_ABSOLU\config\application.properties
+</pre>
 # Create JMeter job in jenkins
 ...
