@@ -19,6 +19,7 @@ Options
 jmeter -n -t test.jmx --systemPropertyFile CHEMIN_ABSOLU\config\application.properties
 </pre>
 # Script read external json and send it in body request :
+<pre>
 import groovy.json.*;
 import java.time.*;
 import java.time.format.DateTimeFormatter;
@@ -32,5 +33,11 @@ obj.email = now.format(formatter)
 log.info new JsonBuilder( obj ).toPrettyString()
 log.info 'mail send : '+obj.email
 vars.putObject("passage", new JsonBuilder( obj ).toPrettyString())
+</pre>
+with variables 
+<pre>
+passage : ${__P(passage)}
+urlPassage : ${__P(urlPassage,C:/Users/imad/Desktop/passage.json)}
+</pre>
 # Create JMeter job in jenkins
 ...
