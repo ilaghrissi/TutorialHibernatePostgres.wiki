@@ -18,5 +18,19 @@ Options
 <pre>
 jmeter -n -t test.jmx --systemPropertyFile CHEMIN_ABSOLU\config\application.properties
 </pre>
+# Script read external json and send it in body request :
+import groovy.json.*;
+import java.time.*;
+import java.time.format.DateTimeFormatter;
+
+def jsonSlurper = new JsonSlurper()
+File fl = new File('${urlPassage}')
+def obj = jsonSlurper.parse(fl)
+def DateTimeFormatter formatter = DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
+def LocalDateTime now = LocalDateTime.now();
+obj.email = now.format(formatter)
+log.info new JsonBuilder( obj ).toPrettyString()
+log.info 'mail send : '+obj.email
+vars.putObject("passage", new JsonBuilder( obj ).toPrettyString())
 # Create JMeter job in jenkins
 ...
