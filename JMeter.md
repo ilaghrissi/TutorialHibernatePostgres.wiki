@@ -39,5 +39,14 @@ with variables
 passage : ${__P(passage)}
 urlPassage : ${__P(urlPassage,C:/Users/imad/Desktop/passage.json)}
 </pre>
+
+<pre>
+baseDir : ${__BeanShell(import org.apache.jmeter.services.FileServer; FileServer.getFileServer().getBaseDir();)}${__BeanShell(File.separator,)}
+</pre>
+
+<pre>
+def uri = vars.get("baseDir").concat(vars.get("urlPassage"));
+File f1 = new File(uri)
+</pre>
 # Create JMeter job in jenkins
 ...
